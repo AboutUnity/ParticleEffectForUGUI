@@ -1,3 +1,11 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前为 4.6.2，提交为 [`25a9cdb4007f5fc05692576bf27d65063de0b4cd`](https://github.com/mob-sakai/ParticleEffectForUGUI/commit/25a9cdb4007f5fc05692576bf27d65063de0b4cd)。
+- 当前代码基于上游 main 的 4.15.1 发布提交 [`d3d52f0ba9eff5e170cbea967154709965d1d61e`](https://github.com/mob-sakai/ParticleEffectForUGUI/commit/d3d52f0ba9eff5e170cbea967154709965d1d61e)，此提交也是本次回溯点。
+- 此处记录的是 Unity 包主线的提交。除本段记录外，文件与该提交一致。
+
+----
+
 # <img alt="UIParticleIcon" src="https://github.com/mob-sakai/ParticleEffectForUGUI/assets/12690315/d76e105e-a840-4f61-a1f6-8cf311c0812d" width="26"/> Particle Effect For UGUI (UI Particle) <!-- omit in toc -->
 
 [![](https://img.shields.io/npm/v/com.coffee.ui-particle?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.coffee.ui-particle/)
